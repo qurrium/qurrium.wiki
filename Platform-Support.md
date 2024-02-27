@@ -22,7 +22,9 @@ We strongly recommend to use Linux based system, due to Python multiprocessing m
   - on `x86_64` Windows 10/11 WSL2 **(recommended)**
   - on `aarch64` 
     - Fujitsu Quantum Simulator with `qiskit-qulacs` making `qulacs` as a `qiskit` backend to run.
-    - Even `Termux` with `proto-distro`, so you can run this on your Android Phone.
+    - Android Terminal emulator `Termux` with `proto-distro`, so you can run this on your Android device if you know how to do.
+      - If you want to try this, I suggest using the devices with sufficient performance CPU like Qualcomm Snapdragon 835 with 10GiB RAM at least.
+      - iSH on iOS/iPadOS can not even handle python environment building although iPad has powerful performance :(.
 
 - **Windows 10/11**
   - on `x86_64`
