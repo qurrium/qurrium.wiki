@@ -1,0 +1,42 @@
+The followings are the OS and hardware architecture we support.
+
+It's basically following [the platform support of qiskit](https://docs.quantum.ibm.com/start/install#operating-system-support).
+
+# Available Python
+
+![Available Python Version](https://img.shields.io/badge/Python-3.9_|_3.10_|_3.11_|_3.12-blue?logo=python&logoColor=white)
+
+Qurry is written in Python 3.9 type hint syntax.
+It can't and won't support Python 3.8 and below since they are too old.
+
+# Available Operation System and Processor Architecture
+
+![Available System](https://img.shields.io/badge/Ubuntu-18.04+-purple?logo=Ubuntu&logoColor=white) ![Available System](https://img.shields.io/badge/Ubuntu_on_WSL-18.04+-purple?logo=Ubuntu&logoColor=white)
+![Available System](https://img.shields.io/badge/Windows-10_|_11-purple?logo=Windows&logoColor=white) ![Available System](https://img.shields.io/badge/MacOS-11+-purple?logo=Apple&logoColor=white)
+
+We strongly recommend to use Linux based system, due to Python multiprocessing may exist some unknown issue on Windows and the GPU acceleration of `Qiskit`, `qiskit-aer-gpu` only works with Nvidia CUDA on Linux.
+
+- **All ManyLinux 2014 compatible distro**
+  Ubuntu 18.04+ LTS, Rocky Linux, ...
+  - on `x86_64` **(recommended)**
+  - on `x86_64` Windows 10/11 WSL2 **(recommended)**
+  - on `aarch64` 
+    - Fujitsu Quantum Simulator with `qiskit-qulacs` making `qulacs` as a `qiskit` backend to run.
+    - Even `Termux` with `proto-distro`, so you can run this on your Android Phone.
+
+- **Windows 10/11**
+  - on `x86_64`
+
+- **MacOS 11+**
+  - on `aarch64 (Apple Silicon, M1/M2/M3 chips)`
+  - on `x86_64 (Intel chips)`
+
+# Dependencies
+
+- with required modules:
+  - `qiskit`, `qiskit-aer`, `tqdm`, `requests`
+
+- with optional modules:
+  - `qiskit-aer-gpu`: when use Linux
+  - `qiskit-ibm-provider`: when use IBM Quantum
+  - `qiskit-ibmq-provider`: when use IBM Quantum, the deprecated version of `qiskit-ibm-provider`
