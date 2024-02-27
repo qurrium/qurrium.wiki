@@ -30,7 +30,7 @@ We strongly recommend to use Linux based system, due to Python multiprocessing m
   - on `x86_64`
 
 - **MacOS 11+**
-  - on `aarch64 (Apple Silicon, M1/M2/M3 chips)`
+  - on `arm64 (Apple Silicon, M1/M2/M3 chips)`
   - on `x86_64 (Intel chips)`
 
 # Dependencies
