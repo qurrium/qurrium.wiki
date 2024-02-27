@@ -25,7 +25,7 @@ We strongly recommend to use Linux based system, due to Python multiprocessing m
     - Android Terminal emulator `Termux` with `proto-distro`, so you can run this on your Android device if you know how to do.
       - If you want to try this, I suggest using the devices with sufficient performance CPU like Qualcomm Snapdragon 865 with 10GiB RAM at least.
       - See ["Quantum computing right at your fingertips"](https://www.instagram.com/p/C1-dQWdSFYB/?utm_source=ig_web_button_share_sheet&igsh=MzRlODBiNWFlZA==) :)
-      - iSH on iOS/iPadOS can not even handle python environment building although iPad has powerful performance :(.
+      - iSH on iOS/iPadOS can not even handle python environment building although iPad has powerful performance :(
 
 - **Windows 10/11**
   - on `x86_64`
