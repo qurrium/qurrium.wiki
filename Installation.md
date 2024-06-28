@@ -1,10 +1,14 @@
-The followings are the available methods for installing qurry.
+# By PyPI - Stable Release
 
-# By PyPI
+- Would show up in `pip list` as `qurrium-x.y.z`
 
-Not available now, but coming soon
+```bash
+pip install qurrium
+```
 
-# By TestPyPI
+# By TestPyPI - Nightly Release
+
+- Would show up in `pip list` as `qurry-x.y.z.devW`
 
 ```bash
 pip install qiskit qiskit-aer tqdm requests 
