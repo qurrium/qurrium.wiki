@@ -1,7 +1,4 @@
-Welcome to the qurry preview wiki!
-
-**This is a preview repo for 2024 March Meeting for we are not ready for [official release](https://github.com/harui2019/qurry)**
-**When the [official release](https://github.com/harui2019/qurry) done, this repo will be archived**
+Welcome to the Qurry wiki!
 
 This is a tool to measure the Renyi entropy, Wave Function Overlap, and Magnetization Squared of given wave function. Running on **IBM Qiskit** with the function from constructing experiment object to pending the jobs to IBMQ automatically.
 
