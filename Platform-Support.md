@@ -16,6 +16,20 @@ It can't and won't support Python 3.8 and below since they are too old.
 
 We strongly recommend to use Linux based system, due to Python multiprocessing may exist some unknown issue on Windows and the GPU acceleration of `Qiskit`, `qiskit-aer-gpu` only works with Nvidia CUDA on Linux.
 
+## Availability
+
+|                  | macos<br/>x86_64 | macos<br/>universal2 | macos<br/>ARM64 | windows<br/>amd64 | windows<br/>win32 | windows<br/>arm64 | linux<br/>x86_64 | linux<br/>i686 | linux<br/>aarch64 |
+| ---------------- | ---------------- | -------------------- | --------------- | ----------------- | ----------------- | ----------------- | ---------------- | -------------- | ----------------- |
+| CPython 3.9      | ✅               | ❌2                   | ✅              | ✅                | ✅                | ✅                | ✅               | ✅             | ✅                |
+| CPython 3.10     | ✅               | ❌2                   | ✅              | ✅                | ✅                | ✅                | ✅               | ✅             | ✅                |
+| CPython 3.11     | ✅               | ❌2                   | ✅              | ✅                | ✅                | ✅                | ✅               | ✅             | ✅                |
+| CPython 3.12     | ✅               | ❌2                  | ✅              | ✅                | ✅                | ✅                | ✅               | ✅             | ✅                |
+| CPython 3.9+ ABI | ❌1              | ❌2                   | ✅              | ✅                | ✅                | ✅                | ✅               | ✅             | ✅                |
+
+1. There are some issues on building.
+2. The functions written in Rust are not avaiable.
+- Note: All linux are based on `manylinux2014`
+
 - **All ManyLinux 2014 compatible distro**
   Ubuntu 18.04+ LTS, Rocky Linux, ...
   - on `x86_64` **(recommended)**
