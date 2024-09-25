@@ -41,11 +41,10 @@ We strongly recommend to use Linux based system, due to Python multiprocessing m
       - See ["Quantum computing right at your fingertips"](https://www.instagram.com/p/C1-dQWdSFYB/?utm_source=ig_web_button_share_sheet&igsh=MzRlODBiNWFlZA==) :)
       - iSH on iOS/iPadOS can not even handle python environment building although iPad has powerful performance :(
 
-- **Windows 10/11**
-  - on `x86_64`
+- **Windows 10/11** on `x86_64`, `x86_32`, `ARM64`
 
 - **MacOS 11+**
-  - on `arm64 (Apple Silicon, M1/M2/M3 chips)`
+  - on `arm64 (Apple Silicon)`
   - on `x86_64 (Intel chips)`
 
 # Dependencies
@@ -54,6 +53,8 @@ We strongly recommend to use Linux based system, due to Python multiprocessing m
   - `qiskit`, `qiskit-aer`, `tqdm`, `requests`
 
 - with optional modules:
-  - `qiskit-aer-gpu`: when use Linux
-  - `qiskit-ibm-provider`: when use IBM Quantum
-  - `qiskit-ibmq-provider`: when use IBM Quantum, the deprecated version of `qiskit-ibm-provider`
+  - `qiskit-aer-gpu`: The CUDA acceleration only on Linux.
+    - `qiskit-aer-gpu-cu11`: Extra support for CUDA11.
+  - `qiskit-ibm-runtime`: Access IBM Quantum and `FackBackend`.
+  - `qiskit-ibm-provider`: Access IBM Quantum. It will deprecated soon.
+  - `qiskit-ibmq-provider`: Access IBM Quantum. It has been deprecated by Qiskit.
